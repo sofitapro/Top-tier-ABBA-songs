@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top Tier ABBA</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #111827, #1f2937);
+      color: white;
+      min-height: 100vh;
+      padding: 40px;
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom: 10px;
+      font-size: 3rem;
+      color: #ffd54f;
+      text-shadow: 0 0 15px rgba(255,213,79,0.5);
+    }
+
+    p{
+      text-align:center;
+      margin-bottom: 40px;
+      color: #d1d5db;
+    }
+
+    .tier-container{
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .tier{
+      display:flex;
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .tier-label{
+      width:120px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:2rem;
+      font-weight:bold;
+      color:white;
+    }
+
+    .songs{
+      flex:1;
+      background:#1f2937;
+      display:flex;
+      flex-wrap:wrap;
+      gap:15px;
+      padding:20px;
+    }
+
+    .song{
+      background:#374151;
+      padding:15px 20px;
+      border-radius:12px;
+      transition:0.3s;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    .song:hover{
+      transform:scale(1.08);
+      background:#4b5563;
+    }
+
+    .S { background:#ef4444; }
+    .A { background:#f97316; }
+    .B { background:#eab308; }
+    .C { background:#22c55e; }
+    .D { background:#3b82f6; }
+
+    footer{
+      text-align:center;
+      margin-top:40px;
+      color:#9ca3af;
+      font-size:0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎵 ABBA Top Tier 🎵</h1>
+  <p>Ranking legendario de las mejores canciones de ABBA</p>
+
+  <div class="tier-container">
+
+    <div class="tier">
+      <div class="tier-label S">S</div>
+      <div class="songs">
+        <div class="song">Dancing Queen</div>
+        <div class="song">Mamma Mia</div>
+        <div class="song">Gimme! Gimme! Gimme!</div>
+        <div class="song">The Winner Takes It All</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-label A">A</div>
+      <div class="songs">
+        <div class="song">Waterloo</div>
+        <div class="song">Voulez-Vous</div>
+        <div class="song">Chiquitita</div>
+        <div class="song">Fernando</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-label B">B</div>
+      <div class="songs">
+        <div class="song">SOS</div>
+        <div class="song">Lay All Your Love On Me</div>
+        <div class="song">Super Trouper</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-label C">C</div>
+      <div class="songs">
+        <div class="song">Take A Chance On Me</div>
+        <div class="song">Money, Money, Money</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-label D">D</div>
+      <div class="songs">
+        <div class="song">I Do, I Do, I Do, I Do, I Do</div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Hecho para fans de ABBA ✨
+  </footer>
+
+</body>
+</html>
